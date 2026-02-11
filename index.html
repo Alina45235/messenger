@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чат с друзьями</title>
+    <link rel="stylesheet" href="style2.css">
+
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Боковая панель с контактами -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="user-profile">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <h3>Алексей Петров</h3>
+                        <p class="status online">в сети</p>
+                    </div>
+                </div>
+                <button class="new-chat-btn" title="Новый чат">
+                    <i class="fas fa-edit"></i>
+                </button>
+            </div>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Поиск в чатах...">
+            </div>
+
+            <div class="contacts-list">
+                <div class="contact active">
+                    <div class="contact-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Анна Смирнова</h4>
+                        <p class="last-message">Готово, отправляю файлы!</p>
+                    </div>
+                    <div class="contact-meta">
+                        <span class="time">12:30</span>
+                        <span class="unread-count">3</span>
+                    </div>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Иван Козлов</h4>
+                        <p class="last-message">Завтра в 10:00 на совещании</p>
+                    </div>
+                    <div class="contact-meta">
+                        <span class="time">11:45</span>
+                    </div>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-avatar">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Мария Иванова</h4>
+                        <p class="last-message">Отличная идея!</p>
+                    </div>
+                    <div class="contact-meta">
+                        <span class="time">Вчера</span>
+                    </div>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-avatar">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Сергей Волков</h4>
+                        <p class="last-message">Жду ответа по проекту</p>
+                    </div>
+                    <div class="contact-meta">
+                        <span class="time">Пн</span>
+                        <span class="unread-count">1</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-menu">
+                    <a href="#" class="menu-item active">
+                        <i class="fas fa-comments"></i>
+                        <span>Чаты</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Контакты</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-cog"></i>
+                        <span>Настройки</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Основная область чата -->
+        <main class="chat-main">
+            <!-- Заголовок чата -->
+            <header class="chat-header">
+                <div class="chat-partner">
+                    <div class="partner-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="partner-info">
+                        <h2>Анна Смирнова</h2>
+                        <p class="partner-status">была в сети 5 минут назад</p>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="action-btn" title="Поиск">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="action-btn" title="Дополнительно">
+                        <i class="fas fa-ellipsis-v"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Область сообщений -->
+            <div class="messages-container">
+                <!-- Дата разделитель -->
+                <div class="date-divider">
+                    <span>Сегодня, 14 октября</span>
+                </div>
+
+                <!-- Сообщение от пользователя (справа) -->
+                <div class="message-row user-message">
+                    <div class="message-wrapper">
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Алексей Петров</span>
+                                <span class="message-time">10:15</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Привет! Как дела с проектом? Уже есть какие-то результаты?</p>
+                            </div>
+                        </div>
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от собеседника (слева) -->
+                <div class="message-row other-message">
+                    <div class="message-wrapper">
+                        <div class="message-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Анна Смирнова</span>
+                                <span class="message-time">10:22</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Привет! Да, уже есть прогресс. Основной функционал готов, осталось протестировать несколько модулей.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от пользователя (справа) -->
+                <div class="message-row user-message">
+                    <div class="message-wrapper">
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Алексей Петров</span>
+                                <span class="message-time">10:25</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Отлично! Когда примерно планируешь завершить тестирование? Клиент ждет предварительную версию к концу недели.</p>
+                            </div>
+                        </div>
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от собеседника (слева) -->
+                <div class="message-row other-message">
+                    <div class="message-wrapper">
+                        <div class="message-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Анна Смирнова</span>
+                                <span class="message-time">10:30</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Думаю, к пятнице все будет готово. Сегодня и завтра закончу тестирование, а в четверг подготовлю документацию.</p>
+                                <p>Кстати, есть вопрос по API интеграции. Нужно уточнить формат данных для платежного шлюза.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от пользователя (справа) -->
+                <div class="message-row user-message">
+                    <div class="message-wrapper">
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Алексей Петров</span>
+                                <span class="message-time">10:35</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>По платежному шлюзу используй JSON формат, как в спецификации. Я отправил тебе пример запроса вчера на почту.</p>
+                                <p>Если будут еще вопросы - пиши, помогу!</p>
+                            </div>
+                        </div>
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от собеседника (слева) с вложением -->
+                <div class="message-row other-message">
+                    <div class="message-wrapper">
+                        <div class="message-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Анна Смирнова</span>
+                                <span class="message-time">10:40</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Спасибо, нашел твое письмо. Вот посмотри, правильно ли я понял структуру данных:</p>
+                                <div class="message-attachment">
+                                    <i class="fas fa-file-code"></i>
+                                    <div class="attachment-info">
+                                        <span class="attachment-name">payment_structure.json</span>
+                                        <span class="attachment-size">2.4 KB</span>
+                                    </div>
+                                    <button class="download-btn">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от пользователя (справа) -->
+                <div class="message-row user-message">
+                    <div class="message-wrapper">
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Алексей Петров</span>
+                                <span class="message-time">10:45</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Да, все верно! Именно такую структуру и ожидает платежная система. Отлично поработал!</p>
+                                <p>Когда закончишь с интеграцией, дай знать - протестируем вместе.</p>
+                            </div>
+                        </div>
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сообщение от собеседника (слева) -->
+                <div class="message-row other-message">
+                    <div class="message-wrapper">
+                        <div class="message-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Анна Смирнова</span>
+                                <span class="message-time">10:50</span>
+                            </div>
+                            <div class="message-bubble">
+                                <p>Хорошо, договорились! Думаю, к завтрашнему вечеру будет готово. Тогда и созвонимся для тестирования.</p>
+                                <p>Спасибо за помощь!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дата разделитель -->
+                <div class="date-divider">
+                    <span>Сейчас</span>
+                </div>
+
+                <!-- Текущее сообщение ввода -->
+                <div class="typing-indicator">
+                    <div class="typing-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="typing-content">
+                        <div class="typing-bubble">
+                            <span class="typing-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            <p>Анна печатает сообщение...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Панель ввода сообщения -->
+            <footer class="message-input-area">
+                <div class="input-tools">
+                    <button class="tool-btn" title="Прикрепить файл">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <button class="tool-btn" title="Эмодзи">
+                        <i class="far fa-smile"></i>
+                    </button>
+                    <button class="tool-btn" title="Фото/Видео">
+                        <i class="fas fa-image"></i>
+                    </button>
+                </div>
+                <div class="message-input-wrapper">
+                    <input type="text" placeholder="Введите сообщение..." class="message-input">
+                    <button class="voice-btn" title="Голосовое сообщение">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                </div>
+                <button class="send-btn" title="Отправить">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Информационная панель  -->
+    <aside class="info-panel">
+        <div class="info-header">
+            <h3>Информация о чате</h3>
+            <button class="close-info">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="info-content">
+            <div class="participant-info">
+                <div class="participant-avatar large">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h4>Анна Смирнова</h4>
+                <p class="participant-role">Frontend разработчик</p>
+                <p class="participant-status"><i class="fas fa-circle online"></i> В сети</p>
+            </div>
+            
+            <div class="info-section">
+                <h5><i class="fas fa-users"></i> Участники</h5>
+                <div class="participants-list">
+                    <div class="participant">
+                        <div class="participant-avatar small">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <span>Анна Смирнова</span>
+                    </div>
+                    <div class="participant">
+                        <div class="participant-avatar small">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span>Алексей Петров</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h5><i class="fas fa-file-alt"></i> Медиафайлы</h5>
+                <div class="media-grid">
+                    <div class="media-item">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="media-item">
+                        <i class="fas fa-file"></i>
+                    </div>
+                    <div class="media-item">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-actions-list">
+                <button class="chat-action-btn">
+                    <i class="fas fa-bell"></i>
+                    <span>Уведомления</span>
+                </button>
+                <button class="chat-action-btn">
+                    <i class="fas fa-search"></i>
+                    <span>Поиск в чате</span>
+                </button>
+                <button class="chat-action-btn">
+                    <i class="fas fa-trash"></i>
+                    <span>Очистить историю</span>
+                </button>
+            </div>
+        </div>
+    </aside>
+</body>
+</html>
